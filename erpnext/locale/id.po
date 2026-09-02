@@ -3266,7 +3266,7 @@ msgctxt "Supplier"
 msgid "Active"
 msgstr "Aktif"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Home Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 #: erpnext/setup/workspace/home/home.json:62
@@ -3282,7 +3282,7 @@ msgstr "Prospek Aktif"
 msgid "Active Status"
 msgstr "Status Aktif"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Home Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 #: erpnext/setup/workspace/home/home.json:66
@@ -21751,8 +21751,8 @@ msgstr "EMU arus"
 
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
-msgid "ERPNext"
-msgstr "ERPNext"
+msgid "ASAERP"
+msgstr "ASAERP"
 
 #. Label of a Desktop Icon
 #. Name of a Workspace
@@ -21760,18 +21760,18 @@ msgstr "ERPNext"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
-msgstr "Pengaturan ERPNext"
+msgid "ASAERP Settings"
+msgstr "Pengaturan ASAERP"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
-msgstr "ERPNext ID Pengguna"
+msgid "ASAERP User ID"
+msgstr "ASAERP ID Pengguna"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
-msgstr "ERPNext akan membuat Entri Buku Persediaan untuk setiap transaksi item ini. Biarkan tidak dicentang untuk barang non-persediaan atau item jasa."
+msgid "ASAERP will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ASAERP akan membuat Entri Buku Persediaan untuk setiap transaksi item ini. Biarkan tidak dicentang untuk barang non-persediaan atau item jasa."
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
 #. ?' (Select) field in DocType 'Buying Settings'
@@ -25498,8 +25498,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Pengguna yang Diizinkan Frappe CRM"
 
 #: erpnext/crm/frappe_crm_api.py:181
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "Sinkronisasi data Frappe CRM tidak diaktifkan di ERPNext. Hubungi Manajer Sistem ERPNext."
+msgid "Frappe CRM data synchronization is not enabled on ASAERP. Contact System Manager of ASAERP."
+msgstr "Sinkronisasi data Frappe CRM tidak diaktifkan di ASAERP. Hubungi Manajer Sistem ASAERP."
 
 #: erpnext/setup/install.py:250
 msgid "Frappe School"
@@ -26597,8 +26597,8 @@ msgstr "Ambil Pemberhentian dari"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "Kenali ERPNext"
+msgid "Get to know ASAERP"
+msgstr "Kenali ASAERP"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -28332,12 +28332,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "Jika barang ini memiliki varian, maka barang tersebut tidak dapat dipilih dalam pesanan penjualan dll."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "Jika opsi ini dikonfigurasi 'Ya', ERPNext akan mencegah Anda membuat Faktur Pembelian atau Penerimaan tanpa membuat Pesanan Pembelian terlebih dahulu. Konfigurasi ini dapat ditimpa untuk pemasok tertentu dengan mengaktifkan kotak centang 'Izinkan Pembuatan Faktur Pembelian Tanpa Pesanan Pembelian' di Data Induk Pemasok."
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "Jika opsi ini dikonfigurasi 'Ya', ASAERP akan mencegah Anda membuat Faktur Pembelian atau Penerimaan tanpa membuat Pesanan Pembelian terlebih dahulu. Konfigurasi ini dapat ditimpa untuk pemasok tertentu dengan mengaktifkan kotak centang 'Izinkan Pembuatan Faktur Pembelian Tanpa Pesanan Pembelian' di Data Induk Pemasok."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "Jika opsi ini dikonfigurasi &#39;Ya&#39;, ERPNext akan mencegah Anda membuat Faktur Pembelian tanpa membuat Tanda Terima Pembelian terlebih dahulu. Konfigurasi ini dapat diganti untuk pemasok tertentu dengan mengaktifkan kotak centang &#39;Izinkan Pembuatan Faktur Pembelian Tanpa Tanda Terima Pembelian&#39; di master Pemasok."
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "Jika opsi ini dikonfigurasi &#39;Ya&#39;, ASAERP akan mencegah Anda membuat Faktur Pembelian tanpa membuat Tanda Terima Pembelian terlebih dahulu. Konfigurasi ini dapat diganti untuk pemasok tertentu dengan mengaktifkan kotak centang &#39;Izinkan Pembuatan Faktur Pembelian Tanpa Tanda Terima Pembelian&#39; di master Pemasok."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:19
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -28362,8 +28362,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "Jika ya, maka gudang ini akan digunakan untuk menyimpan material yang ditolak"
 
 #: erpnext/stock/doctype/item/item.js:1490
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "Jika Anda mengelola persediaan Barang ini di Persediaan Anda, ERPNext akan membuat Entri Buku Persediaan untuk setiap transaksi Barang ini."
+msgid "If you are maintaining stock of this Item in your Inventory, ASAERP will make a stock ledger entry for each transaction of this item."
+msgstr "Jika Anda mengelola persediaan Barang ini di Persediaan Anda, ASAERP akan membuat Entri Buku Persediaan untuk setiap transaksi Barang ini."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -57397,7 +57397,7 @@ msgstr ""
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ASAERP, used to place it in the 3D model."
 msgstr ""
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -61934,8 +61934,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "Sesuatu yang Anda beli sebelum menggunakan ERPNext, dengan jumlah yang Anda bayar, lokasinya, dan berapa banyak yang sudah disusutkan. Lihat [Aset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgid "Something you bought before using ASAERP, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgstr "Sesuatu yang Anda beli sebelum menggunakan ASAERP, dengan jumlah yang Anda bayar, lokasinya, dan berapa banyak yang sudah disusutkan. Lihat [Aset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -66634,7 +66634,7 @@ msgid "The 3D file could not be loaded."
 msgstr ""
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ASAERP."
 msgstr ""
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:486
@@ -68028,8 +68028,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "Tindakan ini akan menghentikan penagihan di masa mendatang. Anda yakin ingin membatalkan langganan ini?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "Tindakan ini akan memutuskan tautan akun ini dari layanan eksternal yang mengintegrasikan ERPNext dengan rekening bank Anda. Itu tidak bisa diurungkan. Apakah Anda yakin ?"
+msgid "This action will unlink this account from any external service integrating ASAERP with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "Tindakan ini akan memutuskan tautan akun ini dari layanan eksternal yang mengintegrasikan ASAERP dengan rekening bank Anda. Itu tidak bisa diurungkan. Apakah Anda yakin ?"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
 #. (Check) field in DocType 'Selling Settings'
@@ -69161,7 +69161,7 @@ msgid "Too many columns. Export the report and print it using a spreadsheet appl
 msgstr "Terlalu banyak kolom. Ekspor laporan dan cetak menggunakan aplikasi spreadsheet."
 
 #. Name of a Dashboard Chart
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ASAERP Settings Workspace
 #: erpnext/selling/dashboard_chart/top_customers/top_customers.json:2
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
@@ -70033,7 +70033,7 @@ msgstr "Total Biaya Faktur Vendor (Mata Uang Perusahaan)"
 msgid "Total Views"
 msgstr "Total Tayangan"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72228,8 +72228,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "Pengguna belum menerapkan aturan pada faktur {0}"
 
 #: erpnext/crm/frappe_crm_api.py:193
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "Pengguna tidak diizinkan menyinkronkan data dari Frappe CRM ke ERPNext. Hubungi Manajer Sistem ERPNext."
+msgid "User not allowed to synchronize data from Frappe CRM on ASAERP. Contact System Manager of ASAERP."
+msgstr "Pengguna tidak diizinkan menyinkronkan data dari Frappe CRM ke ASAERP. Hubungi Manajer Sistem ASAERP."
 
 #: erpnext/setup/doctype/employee/employee.py:310
 #, python-brace-format
@@ -73418,8 +73418,8 @@ msgid "Vouchers"
 msgstr "Voucher"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "PERINGATAN: Aplikasi Exotel telah dipisahkan dari ERPNext, silakan instal aplikasi untuk terus menggunakan integrasi Exotel."
+msgid "WARNING: Exotel app has been separated from ASAERP, please install the app to continue using Exotel integration."
+msgstr "PERINGATAN: Aplikasi Exotel telah dipisahkan dari ASAERP, silakan instal aplikasi untuk terus menggunakan integrasi Exotel."
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -75669,8 +75669,8 @@ msgid "Zip File"
 msgstr "File ZIP"
 
 #: erpnext/stock/reorder_item.py:400
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[Penting] [ERPNext] Kesalahan Penyusunan Ulang Otomatis"
+msgid "[Important] [ASAERP] Auto Reorder Errors"
+msgstr "[Penting] [ASAERP] Kesalahan Penyusunan Ulang Otomatis"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:439
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:449

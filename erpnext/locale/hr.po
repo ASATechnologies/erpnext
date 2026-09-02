@@ -3282,7 +3282,7 @@ msgctxt "Supplier"
 msgid "Active"
 msgstr "Aktivan"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Home Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 #: erpnext/setup/workspace/home/home.json:62
@@ -3298,7 +3298,7 @@ msgstr "Aktivni Potencijalni Klijenti"
 msgid "Active Status"
 msgstr "Aktivan status"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Home Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 #: erpnext/setup/workspace/home/home.json:66
@@ -21772,7 +21772,7 @@ msgstr "EMU struje"
 
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
-msgid "ERPNext"
+msgid "ASAERP"
 msgstr "Sistem"
 
 #. Label of a Desktop Icon
@@ -21781,17 +21781,17 @@ msgstr "Sistem"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
+msgid "ASAERP Settings"
 msgstr "Postavke"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
+msgid "ASAERP User ID"
 msgstr "ID Korisnika"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgid "ASAERP will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
 msgstr "Sustav će napraviti unos u registar zaliha za svaku transakciju ovog artikla. Ostavite onemogućeno za artikle koji nisu na zalihi ili su usluge."
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
@@ -25519,7 +25519,7 @@ msgid "Frappe CRM Allowed User"
 msgstr "Dozvoljeni korisnik Prodajne Podrške"
 
 #: erpnext/crm/frappe_crm_api.py:181
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
+msgid "Frappe CRM data synchronization is not enabled on ASAERP. Contact System Manager of ASAERP."
 msgstr "Sinkronizacija podataka Prodajne Podrške nije omogućena U Sustavu. Obrati se Upravitelju Sustava."
 
 #: erpnext/setup/install.py:250
@@ -26618,8 +26618,8 @@ msgstr "Preuzmi Stanice iz"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "Upoznajte ERPNext"
+msgid "Get to know ASAERP"
+msgstr "Upoznajte ASAERP"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -28354,11 +28354,11 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "Ako ovaj artikal ima varijante, onda se ne može odabrati u prodajnim nalozima itd."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
 msgstr "Ako je ova opcija konfigurirana kao 'Da', sustav će vas spriječiti da kreirate Fakturu Nabave ili Račun bez prethodnog izrade Naloga Nabave. Ova konfiguracija se može zaobići za određenog dobavljača tako što će se omogućiti 'Dozvoli Izradu Fakture Nabave bez Naloga Nabave' u Postavkama Dobavljača."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
 msgstr "Ako je ova opcija konfigurirana kao 'Da', sustav će vas spriječiti da kreirate Fakturu Nabave bez prethodnog izrade Računa Nabave. Ova konfiguracija se može poništiti za određenog dobavljača tako što će se omogućiti 'Dozvoli Izradu Fakture Nabave bez Računa Nabave' u Postavkama Dobavljača."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:19
@@ -28384,7 +28384,7 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "Ako da, onda će se ovo skladište koristiti za skladištenje odbijenog materijala"
 
 #: erpnext/stock/doctype/item/item.js:1490
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
+msgid "If you are maintaining stock of this Item in your Inventory, ASAERP will make a stock ledger entry for each transaction of this item."
 msgstr "Ako održavate zalihe ovog artikla u svojim zalihama, sustav će napraviti unos u registar zaliha za svaku transakciju ovog artikla."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
@@ -57419,7 +57419,7 @@ msgstr "STEP datoteka (.step ili .stp) ili CSV datoteka. CSV datoteka treba stup
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ASAERP, used to place it in the 3D model."
 msgstr "STEP, STL ili GLB datoteka materijala dodanog u Sustavu, koja se koristi za njegovo postavljanje u 3D model."
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -61958,8 +61958,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "Nešto što ste kupili prije korištenja ERPNext-a, s iznosom koji ste platili, mjestom gdje se nalazi i koliko je već amortizirano. Pogledajte [Imovina](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgid "Something you bought before using ASAERP, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgstr "Nešto što ste kupili prije korištenja ASAERP-a, s iznosom koji ste platili, mjestom gdje se nalazi i koliko je već amortizirano. Pogledajte [Imovina](https://docs.frappe.io/erpnext/user/manual/en/asset)."
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -66660,7 +66660,7 @@ msgid "The 3D file could not be loaded."
 msgstr "3D datoteka se nije mogla učitati."
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ASAERP."
 msgstr "Nedostaju datoteke 3D preglednika. Izvrši instalaciju yarn-a za Sustav."
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:486
@@ -68054,7 +68054,7 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "Ova radnja će zaustaviti buduće naplate. Jeste li sigurni da želite otkazati ovu pretplatu?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
+msgid "This action will unlink this account from any external service integrating ASAERP with your bank accounts. It cannot be undone. Are you certain ?"
 msgstr "Ova radnja će prekinuti vezu ovog računa sa bilo kojom eksternom uslugom koja integriše Sustav sa vašim bankovnim računima. Ne može se poništiti. Jeste li sigurni?"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
@@ -69187,7 +69187,7 @@ msgid "Too many columns. Export the report and print it using a spreadsheet appl
 msgstr "Previše kolona. Izvezi izvještaj i ispiši ga pomoću aplikacije za proračunske tablice."
 
 #. Name of a Dashboard Chart
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ASAERP Settings Workspace
 #: erpnext/selling/dashboard_chart/top_customers/top_customers.json:2
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
@@ -70059,7 +70059,7 @@ msgstr "Ukupna Vrijednost Faktura Dobavljača (Valuta Tvrtke)"
 msgid "Total Views"
 msgstr "Ukupno Pregleda"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72254,7 +72254,7 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "Korisnik nije primijenio pravilo na fakturi {0}"
 
 #: erpnext/crm/frappe_crm_api.py:193
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
+msgid "User not allowed to synchronize data from Frappe CRM on ASAERP. Contact System Manager of ASAERP."
 msgstr "Korisniku nije dopuštena sinkronizacija podataka iz Prodajne Podrške u Sustav. Obratite se Upravitelju Sustava."
 
 #: erpnext/setup/doctype/employee/employee.py:310
@@ -73444,7 +73444,7 @@ msgid "Vouchers"
 msgstr "Verifikati"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
+msgid "WARNING: Exotel app has been separated from ASAERP, please install the app to continue using Exotel integration."
 msgstr "UPOZORENJE: Exotel aplikacija je odvojena od Sustava, instalirajte aplikaciju da nastavite koristiti Exotel integraciju."
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
@@ -75695,8 +75695,8 @@ msgid "Zip File"
 msgstr "Zip Datoteka"
 
 #: erpnext/stock/reorder_item.py:400
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[Važno] [ERPNext] Greške Automatskog Preuređenja"
+msgid "[Important] [ASAERP] Auto Reorder Errors"
+msgstr "[Važno] [ASAERP] Greške Automatskog Preuređenja"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:439
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:449

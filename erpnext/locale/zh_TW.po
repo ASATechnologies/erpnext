@@ -3259,7 +3259,7 @@ msgctxt "Supplier"
 msgid "Active"
 msgstr "啟用中"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Home Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:27
 #: erpnext/setup/workspace/home/home.json:62
@@ -3275,7 +3275,7 @@ msgstr "有效銷售線索"
 msgid "Active Status"
 msgstr "在產狀態"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Home Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:31
 #: erpnext/setup/workspace/home/home.json:66
@@ -21749,8 +21749,8 @@ msgstr "電流電磁單位"
 
 #. Label of a Desktop Icon
 #: erpnext/desktop_icon/erpnext.json:9
-msgid "ERPNext"
-msgstr "ERPNext"
+msgid "ASAERP"
+msgstr "ASAERP"
 
 #. Label of a Desktop Icon
 #. Name of a Workspace
@@ -21758,18 +21758,18 @@ msgstr "ERPNext"
 #: erpnext/desktop_icon/erpnext_settings.json:10
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:19
 #: erpnext/workspace_sidebar/erpnext_settings.json:243
-msgid "ERPNext Settings"
-msgstr "ERPNext設定"
+msgid "ASAERP Settings"
+msgstr "ASAERP設定"
 
 #. Label of the user_id (Data) field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:32
-msgid "ERPNext User ID"
-msgstr "ERPNext使用者ID"
+msgid "ASAERP User ID"
+msgstr "ASAERP使用者ID"
 
 #. Description of the 'Maintain Stock' (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json:244
-msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
-msgstr "ERPNext 會為此項目的每筆交易建立庫存分類帳分錄。非庫存或服務項目請勿勾選。"
+msgid "ASAERP will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ASAERP 會為此項目的每筆交易建立庫存分類帳分錄。非庫存或服務項目請勿勾選。"
 
 #. Option for the 'How often should project be updated of Total Purchase Cost
 #. ?' (Select) field in DocType 'Buying Settings'
@@ -25495,8 +25495,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Frappe CRM 允許使用者"
 
 #: erpnext/crm/frappe_crm_api.py:181
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "ERPNext 上未啟用 Frappe CRM 資料同步。請聯絡 ERPNext 的系統管理員。"
+msgid "Frappe CRM data synchronization is not enabled on ASAERP. Contact System Manager of ASAERP."
+msgstr "ASAERP 上未啟用 Frappe CRM 資料同步。請聯絡 ASAERP 的系統管理員。"
 
 #: erpnext/setup/install.py:250
 msgid "Frappe School"
@@ -26594,8 +26594,8 @@ msgstr "獲取站點來源"
 
 #. Title of the Module Onboarding 'Organization Onboarding'
 #: erpnext/setup/module_onboarding/organization_onboarding/organization_onboarding.json:55
-msgid "Get to know ERPNext"
-msgstr "認識 ERPNext"
+msgid "Get to know ASAERP"
+msgstr "認識 ASAERP"
 
 #. Title of the Module Onboarding 'Accounting Onboarding'
 #. Title of an Onboarding Step
@@ -28330,12 +28330,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "勾選表示該物料不能用於實際業務，是僅用於生成多規格物料的範本"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:76
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "若配置為'是'，ERPNext將阻止您先於採購訂單建立採購發票或收貨單。可在供應商主資料中勾選'允許無採購訂單建立採購發票'覆蓋此設定"
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "若配置為'是'，ASAERP將阻止您先於採購訂單建立採購發票或收貨單。可在供應商主資料中勾選'允許無採購訂單建立採購發票'覆蓋此設定"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:83
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "若配置為'是'，ERPNext將阻止您先於採購收貨單建立採購發票。可在供應商主資料中勾選'允許無採購收貨單建立採購發票'覆蓋此設定"
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "若配置為'是'，ASAERP將阻止您先於採購收貨單建立採購發票。可在供應商主資料中勾選'允許無採購收貨單建立採購發票'覆蓋此設定"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:19
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -28360,8 +28360,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "如勾選則該倉庫是檢驗不合格待退貨的拒收倉"
 
 #: erpnext/stock/doctype/item/item.js:1490
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "若在庫存中維護此 Item，ERPNext將為每筆交易建立庫存分類帳分錄"
+msgid "If you are maintaining stock of this Item in your Inventory, ASAERP will make a stock ledger entry for each transaction of this item."
+msgstr "若在庫存中維護此 Item，ASAERP將為每筆交易建立庫存分類帳分錄"
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -57395,7 +57395,7 @@ msgstr ""
 
 #. Description of the '3D Model' (Attach) field in DocType 'BOM Creator Item'
 #: erpnext/manufacturing/doctype/bom_creator_item/bom_creator_item.json:331
-msgid "STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model."
+msgid "STEP, STL or GLB file of a material added in ASAERP, used to place it in the 3D model."
 msgstr ""
 
 #. Label of the swift_number (Read Only) field in DocType 'Payment Request'
@@ -61934,8 +61934,8 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Record an asset you already own'
 #: erpnext/assets/onboarding_step/create_existing_asset/create_existing_asset.json:5
-msgid "Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
-msgstr "您在使用 ERPNext 之前購買的物品，包括已付金額、存放位置以及已折舊的金額。請參閱 [資產](https://docs.frappe.io/erpnext/user/manual/en/asset)。"
+msgid "Something you bought before using ASAERP, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+msgstr "您在使用 ASAERP 之前購買的物品，包括已付金額、存放位置以及已折舊的金額。請參閱 [資產](https://docs.frappe.io/erpnext/user/manual/en/asset)。"
 
 #. Description of a DocType
 #: erpnext/quality_management/doctype/quality_goal/quality_goal.json:5
@@ -66636,7 +66636,7 @@ msgid "The 3D file could not be loaded."
 msgstr ""
 
 #: erpnext/public/js/bom_creator/model_loaders.js:98
-msgid "The 3D viewer files are missing. Run yarn install for ERPNext."
+msgid "The 3D viewer files are missing. Run yarn install for ASAERP."
 msgstr ""
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:486
@@ -68030,8 +68030,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "此操作將停止未來的結算。您確定要取消此訂閱嗎？"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "此操作將取消此帳戶與將ERPNext與您的銀行帳戶整合的任何外部服務的鏈接。它無法撤銷。你確定嗎 ？"
+msgid "This action will unlink this account from any external service integrating ASAERP with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "此操作將取消此帳戶與將ASAERP與您的銀行帳戶整合的任何外部服務的鏈接。它無法撤銷。你確定嗎 ？"
 
 #. Description of the 'Allow Sales Order creation for expired Quotation'
 #. (Check) field in DocType 'Selling Settings'
@@ -69163,7 +69163,7 @@ msgid "Too many columns. Export the report and print it using a spreadsheet appl
 msgstr "太多的列。匯出報表，並使用電子表格應用程序進行列印。"
 
 #. Name of a Dashboard Chart
-#. Label of a chart in the ERPNext Settings Workspace
+#. Label of a chart in the ASAERP Settings Workspace
 #: erpnext/selling/dashboard_chart/top_customers/top_customers.json:2
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:6
 msgid "Top Customers"
@@ -70035,7 +70035,7 @@ msgstr "供應商發票總成本（公司貨幣）"
 msgid "Total Views"
 msgstr "總訪問量"
 
-#. Label of a number card in the ERPNext Settings Workspace
+#. Label of a number card in the ASAERP Settings Workspace
 #. Label of a number card in the Stock Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:35
 #: erpnext/stock/workspace/stock/stock.json:789
@@ -72230,8 +72230,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "使用者未在發票{0}上應用規則"
 
 #: erpnext/crm/frappe_crm_api.py:193
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "不允許使用者從 Frappe CRM 同步資料至 ERPNext。請聯絡 ERPNext 的系統管理員。"
+msgid "User not allowed to synchronize data from Frappe CRM on ASAERP. Contact System Manager of ASAERP."
+msgstr "不允許使用者從 Frappe CRM 同步資料至 ASAERP。請聯絡 ASAERP 的系統管理員。"
 
 #: erpnext/setup/doctype/employee/employee.py:310
 #, python-brace-format
@@ -73420,8 +73420,8 @@ msgid "Vouchers"
 msgstr "憑證"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:33
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "警告：Exotel應用已從ERPNext分離，請安裝該應用以繼續使用Exotel整合"
+msgid "WARNING: Exotel app has been separated from ASAERP, please install the app to continue using Exotel integration."
+msgstr "警告：Exotel應用已從ASAERP分離，請安裝該應用以繼續使用Exotel整合"
 
 #. Label of the wip_composite_asset (Link) field in DocType 'Purchase Invoice
 #. Item'
@@ -75671,8 +75671,8 @@ msgid "Zip File"
 msgstr "壓縮文件"
 
 #: erpnext/stock/reorder_item.py:400
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[重要][ERPNext]自動補貨錯誤"
+msgid "[Important] [ASAERP] Auto Reorder Errors"
+msgstr "[重要][ASAERP]自動補貨錯誤"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:439
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:449
