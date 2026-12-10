@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ERPNext VERSION\n"
+"Project-Id-Version: ASAERP VERSION\n"
 "Report-Msgid-Bugs-To: hello@frappe.io\n"
 "POT-Creation-Date: 2026-10-19 18:38+0053\n"
 "PO-Revision-Date: 2026-10-19 19:56+0053\n"
@@ -82,7 +82,7 @@ msgstr "\"SN-01::10\" für \"SN-01\" bis \"SN-10\""
 msgid ""
 "# Account Settings\n"
 "\n"
-"In ERPNext, Accounting features are configurable as per your business needs. Accounts Settings is the place to define some of your accounting preferences like:\n"
+"In ASAERP, Accounting features are configurable as per your business needs. Accounts Settings is the place to define some of your accounting preferences like:\n"
 "\n"
 " - Credit Limit and over billing settings\n"
 " - Taxation preferences\n"
@@ -90,7 +90,7 @@ msgid ""
 msgstr ""
 "# Buchhaltungseinstellungen\n"
 "\n"
-"In ERPNext können Sie die Buchhaltungsfunktionen entsprechend Ihren geschäftlichen Anforderungen konfigurieren. In den Buchhaltungseinstellungen können Sie unter anderem Folgendes konfigurieren:\n"
+"In ASAERP können Sie die Buchhaltungsfunktionen entsprechend Ihren geschäftlichen Anforderungen konfigurieren. In den Buchhaltungseinstellungen können Sie unter anderem Folgendes konfigurieren:\n"
 "\n"
 " - Einstellungen für Kreditlimit und Überfakturierung\n"
 " - Einstellungen für die Besteuerung\n"
@@ -101,7 +101,7 @@ msgstr ""
 msgid ""
 "# Account Settings\n"
 "\n"
-"This is a crucial piece of configuration. There are various account settings in ERPNext to restrict and configure actions in the Accounting module.\n"
+"This is a crucial piece of configuration. There are various account settings in ASAERP to restrict and configure actions in the Accounting module.\n"
 "\n"
 "The following settings are avaialble for you to configure\n"
 "\n"
@@ -130,11 +130,11 @@ msgstr ""
 msgid ""
 "# Add an Existing Asset\n"
 "\n"
-"If you are just starting with ERPNext, you will need to enter Assets you already possess. You can add them as existing fixed assets in ERPNext. Please note that you will have to make a Journal Entry separately updating the opening balance in the fixed asset account."
+"If you are just starting with ASAERP, you will need to enter Assets you already possess. You can add them as existing fixed assets in ASAERP. Please note that you will have to make a Journal Entry separately updating the opening balance in the fixed asset account."
 msgstr ""
 "# Vorhandene Vermögensgegenstände hinzufügen\n"
 "\n"
-"Wenn Sie gerade erst mit ERPNext beginnen, müssen Sie die Vermögensgegenstände, die Sie bereits besitzen, eingeben. Sie können sie als bestehende Vermögensgegenstände in ERPNext hinzufügen. Bitte beachten Sie, dass Sie einen separaten Buchungssatz vornehmen müssen, um den Eröffnungssaldo des Anlagenkontos zu aktualisieren."
+"Wenn Sie gerade erst mit ASAERP beginnen, müssen Sie die Vermögensgegenstände, die Sie bereits besitzen, eingeben. Sie können sie als bestehende Vermögensgegenstände in ASAERP hinzufügen. Bitte beachten Sie, dass Sie einen separaten Buchungssatz vornehmen müssen, um den Eröffnungssaldo des Anlagenkontos zu aktualisieren."
 
 #. Description of the Onboarding Step 'Create Your First Sales Invoice '
 #: erpnext/setup/onboarding_step/create_your_first_sales_invoice/create_your_first_sales_invoice.json:4
@@ -239,11 +239,11 @@ msgstr ""
 msgid ""
 "# Chart Of Accounts\n"
 "\n"
-"ERPNext sets up a simple chart of accounts for each Company you create, but you can modify it according to business and legal requirements."
+"ASAERP sets up a simple chart of accounts for each Company you create, but you can modify it according to business and legal requirements."
 msgstr ""
 "# Kontenplan\n"
 "\n"
-"ERPNext erstellt ein einfaches Kontendiagramm für jede von Ihnen erstellte Firma, aber Sie können es entsprechend den geschäftlichen und rechtlichen Anforderungen ändern."
+"ASAERP erstellt ein einfaches Kontendiagramm für jede von Ihnen erstellte Firma, aber Sie können es entsprechend den geschäftlichen und rechtlichen Anforderungen ändern."
 
 #. Description of the Onboarding Step 'Check Stock Ledger'
 #. Description of the Onboarding Step 'Check Stock Projected Qty'
@@ -251,10 +251,10 @@ msgstr ""
 #: erpnext/stock/onboarding_step/view_stock_projected_qty/view_stock_projected_qty.json:5
 msgid ""
 "# Check Stock Reports\n"
-"Based on the various stock transactions, you can get a host of one-click Stock Reports in ERPNext like Stock Ledger, Stock Balance, Projected Quantity, and Ageing analysis."
+"Based on the various stock transactions, you can get a host of one-click Stock Reports in ASAERP like Stock Ledger, Stock Balance, Projected Quantity, and Ageing analysis."
 msgstr ""
 "# Bestandsberichte prüfen\n"
-"Basierend auf den verschiedenen Bestandstransaktionen können Sie in ERPNext mit einem Klick eine Vielzahl von Bestandsberichten abrufen, z. B. Bestandsbuch, Bestandsbilanz, prognostizierte Menge und Alterungsanalyse."
+"Basierend auf den verschiedenen Bestandstransaktionen können Sie in ASAERP mit einem Klick eine Vielzahl von Bestandsberichten abrufen, z. B. Bestandsbuch, Bestandsbilanz, prognostizierte Menge und Alterungsanalyse."
 
 #. Description of the Onboarding Step 'Cost Centers for Budgeting and Analysis'
 #: erpnext/accounts/onboarding_step/cost_centers_for_report_and_budgeting/cost_centers_for_report_and_budgeting.json:5
@@ -263,13 +263,13 @@ msgid ""
 "\n"
 "While your Books of Accounts are framed to fulfill statutory requirements, you can set up Cost Center and Accounting Dimensions to address your companies reporting and budgeting requirements.\n"
 "\n"
-"Click here to learn more about how  <b>[Cost Center](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> and <b> [Dimensions](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-dimensions)</b> allow you to get advanced financial analytics reports from ERPNext."
+"Click here to learn more about how  <b>[Cost Center](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> and <b> [Dimensions](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-dimensions)</b> allow you to get advanced financial analytics reports from ASAERP."
 msgstr ""
 "# Kostenstellen für Budgetierung und Analyse\n"
 "\n"
 "Während Ihre Geschäftsbücher so gestaltet sind, dass sie die gesetzlichen Anforderungen erfüllen, können Sie Kostenstellen und Buchhaltungsdimensionen einrichten, um die Berichts- und Budgetierungsanforderungen Ihres Unternehmens zu erfüllen.\n"
 "\n"
-"Klicken Sie hier, um mehr darüber zu erfahren, wie Sie mit  <b>[Kostenstellen](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> und <b> [Dimensionen](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-dimensions)</b> fortschrittliche Finanzanalyseberichte von ERPNext erhalten können."
+"Klicken Sie hier, um mehr darüber zu erfahren, wie Sie mit  <b>[Kostenstellen](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> und <b> [Dimensionen](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-dimensions)</b> fortschrittliche Finanzanalyseberichte von ASAERP erhalten können."
 
 #. Description of the Onboarding Step 'Finished Items'
 #: erpnext/manufacturing/onboarding_step/create_product/create_product.json:5
@@ -345,11 +345,11 @@ msgstr ""
 msgid ""
 "# Create a Letter Head\n"
 "\n"
-"A Letter Head contains your organization's name, logo, address, etc which appears at the header and footer portion in documents. You can learn more about Setting up Letter Head in ERPNext here.\n"
+"A Letter Head contains your organization's name, logo, address, etc which appears at the header and footer portion in documents. You can learn more about Setting up Letter Head in ASAERP here.\n"
 msgstr ""
 "# Erstellen Sie einen Briefkopf\n"
 "\n"
-"Ein Briefkopf enthält den Namen, das Logo, die Adresse usw. Ihrer Organisation, die in der Kopf- und Fußzeile von Dokumenten angezeigt werden. Weitere Informationen zum Einrichten des Briefkopfes in ERPNext finden Sie hier.\n"
+"Ein Briefkopf enthält den Namen, das Logo, die Adresse usw. Ihrer Organisation, die in der Kopf- und Fußzeile von Dokumenten angezeigt werden. Weitere Informationen zum Einrichten des Briefkopfes in ASAERP finden Sie hier.\n"
 
 #. Description of the Onboarding Step 'Create your first Quotation'
 #: erpnext/setup/onboarding_step/create_a_quotation/create_a_quotation.json:5
@@ -422,13 +422,13 @@ msgid ""
 "\n"
 "Item is a product or a service offered by your company, or something you buy as a part of your supplies or raw materials.\n"
 "\n"
-"Items are integral to everything you do in ERPNext - from billing, purchasing to managing inventory. Everything you buy or sell, whether it is a physical product or a service is an Item. Items can be stock, non-stock, variants, serialized, batched, assets, etc.\n"
+"Items are integral to everything you do in ASAERP - from billing, purchasing to managing inventory. Everything you buy or sell, whether it is a physical product or a service is an Item. Items can be stock, non-stock, variants, serialized, batched, assets, etc.\n"
 msgstr ""
 "# Artikel erstellen\n"
 "\n"
 "Ein Artikel ist ein Produkt oder eine Dienstleistung, die von Ihrem Unternehmen angeboten wird, oder etwas, das Sie als Teil Ihrer Vorräte oder Rohmaterialien kaufen.\n"
 "\n"
-"Artikel sind ein integraler Bestandteil aller Vorgänge in ERPNext - von der Rechnungsstellung über den Einkauf bis hin zur Bestandsverwaltung. Alles, was Sie kaufen oder verkaufen, egal ob es sich um ein physisches Produkt oder eine Dienstleistung handelt, ist ein Artikel. Artikel können mit Lagerhaltung, ohne Lagerhaltung, in Varianten, in Seriennummern, in Chargen, als Anlagegüter usw. sein.\n"
+"Artikel sind ein integraler Bestandteil aller Vorgänge in ASAERP - von der Rechnungsstellung über den Einkauf bis hin zur Bestandsverwaltung. Alles, was Sie kaufen oder verkaufen, egal ob es sich um ein physisches Produkt oder eine Dienstleistung handelt, ist ein Artikel. Artikel können mit Lagerhaltung, ohne Lagerhaltung, in Varianten, in Seriennummern, in Chargen, als Anlagegüter usw. sein.\n"
 
 #. Description of the Onboarding Step 'Create an Item'
 #: erpnext/stock/onboarding_step/create_an_item/create_an_item.json:5
@@ -448,12 +448,12 @@ msgstr ""
 msgid ""
 "# Create first Purchase Order\n"
 "\n"
-"Purchase Order is at the heart of your buying transactions. In ERPNext, Purchase Order can can be created against a Purchase Material Request (indent) and Supplier Quotation as well.  Purchase Orders is also linked to Purchase Receipt and Purchase Invoices, allowing you to keep a birds-eye view on your purchase deals.\n"
+"Purchase Order is at the heart of your buying transactions. In ASAERP, Purchase Order can can be created against a Purchase Material Request (indent) and Supplier Quotation as well.  Purchase Orders is also linked to Purchase Receipt and Purchase Invoices, allowing you to keep a birds-eye view on your purchase deals.\n"
 "\n"
 msgstr ""
 "# Erste Bestellung erstellen\n"
 "\n"
-"Die Bestellung ist das Herzstück Ihrer Einkaufstransaktionen. In ERPNext kann eine Bestellung auch aus einer Materialanforderung und einem Lieferantenangebot erstellt werden. Bestellungen sind auch mit Eingangsbelegen und Eingangsrechnungen verknüpft, so dass Sie Ihre Einkaufsgeschäfte aus der Vogelperspektive verfolgen können.\n"
+"Die Bestellung ist das Herzstück Ihrer Einkaufstransaktionen. In ASAERP kann eine Bestellung auch aus einer Materialanforderung und einem Lieferantenangebot erstellt werden. Bestellungen sind auch mit Eingangsbelegen und Eingangsrechnungen verknüpft, so dass Sie Ihre Einkaufsgeschäfte aus der Vogelperspektive verfolgen können.\n"
 "\n"
 
 #. Description of the Onboarding Step 'Create Your First Purchase Invoice '
@@ -476,13 +476,13 @@ msgstr ""
 msgid ""
 "# Financial Statements\n"
 "\n"
-"In ERPNext, you can get crucial financial reports like [Balance Sheet] and [Profit and Loss] statements with a click of a button. You can run in the report for a different period and plot analytics charts premised on statement data. For more reports, check sections like Financial Statements, General Ledger, and Profitability reports.\n"
+"In ASAERP, you can get crucial financial reports like [Balance Sheet] and [Profit and Loss] statements with a click of a button. You can run in the report for a different period and plot analytics charts premised on statement data. For more reports, check sections like Financial Statements, General Ledger, and Profitability reports.\n"
 "\n"
 "<b>[Check Accounting reports](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-reports)</b>"
 msgstr ""
 "# Finanzberichte\n"
 "\n"
-"In ERPNext können Sie mit einem Klick wichtige Finanzberichte wie [Bilanz] und [Gewinn- und Verlustrechnungen] abrufen. Sie können den Bericht für einen beliebigen Zeitraum ausführen und Diagramme basierend auf den Daten erstellen. Weitere Berichte finden Sie in den Abschnitten „Finanzberichte“, „Hauptbuch“ und „Rentabilitätsberichte“.\n"
+"In ASAERP können Sie mit einem Klick wichtige Finanzberichte wie [Bilanz] und [Gewinn- und Verlustrechnungen] abrufen. Sie können den Bericht für einen beliebigen Zeitraum ausführen und Diagramme basierend auf den Daten erstellen. Weitere Berichte finden Sie in den Abschnitten „Finanzberichte“, „Hauptbuch“ und „Rentabilitätsberichte“.\n"
 "\n"
 "<b>[Buchhaltungsberichte prüfen](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-reports)</b>"
 
@@ -521,11 +521,11 @@ msgstr ""
 msgid ""
 "# Import Data from Spreadsheet\n"
 "\n"
-"In ERPNext, you can easily migrate your historical data using spreadsheets. You can use it for migrating not just masters (like Customer, Supplier, Items), but also for transactions like (outstanding invoices, opening stock and accounting entries, etc)."
+"In ASAERP, you can easily migrate your historical data using spreadsheets. You can use it for migrating not just masters (like Customer, Supplier, Items), but also for transactions like (outstanding invoices, opening stock and accounting entries, etc)."
 msgstr ""
 "# Daten aus Tabellen importieren\n"
 "\n"
-"In ERPNext können Sie Ihre historischen Daten ganz einfach mithilfe von Tabellen migrieren. Sie können damit nicht nur Stammdaten (wie Kunden, Lieferanten, Artikel) migrieren, sondern auch Transaktionen (ausstehende Rechnungen, Anfangsbestand und Buchungen, etc.)."
+"In ASAERP können Sie Ihre historischen Daten ganz einfach mithilfe von Tabellen migrieren. Sie können damit nicht nur Stammdaten (wie Kunden, Lieferanten, Artikel) migrieren, sondern auch Transaktionen (ausstehende Rechnungen, Anfangsbestand und Buchungen, etc.)."
 
 #: erpnext/manufacturing/report/work_order_stock_report/work_order_stock_report.py:148
 msgid "# In Stock"
@@ -544,12 +544,12 @@ msgstr ""
 #: erpnext/stock/onboarding_step/create_a_stock_entry/create_a_stock_entry.json:5
 msgid ""
 "# Manage Stock Movements\n"
-"Stock entry allows you to register the movement of stock for various purposes like transfer, received, issues, repacked, etc. To address issues related to theft and pilferages,  you can always ensure that the movement of goods happens against a document reference Stock Entry in ERPNext.\n"
+"Stock entry allows you to register the movement of stock for various purposes like transfer, received, issues, repacked, etc. To address issues related to theft and pilferages,  you can always ensure that the movement of goods happens against a document reference Stock Entry in ASAERP.\n"
 "\n"
 "Let’s get a quick walk-through on the various scenarios covered in Stock Entry by watching [*this video*](https://www.youtube.com/watch?v=Njt107hlY3I)."
 msgstr ""
 "# Bestandsbewegungen verwalten\n"
-"Mit der Lagerbewegung können Sie die Bestandsbewegungen für verschiedene Zwecke wie Transfer, Empfang, Ausgabe, Umpacken usw. registrieren. Um Probleme im Zusammenhang mit Diebstahl und Unterschlagung zu lösen, können Sie immer sicherstellen, dass die Warenbewegung gegen eine Dokumentenreferenz in ERPNext, der sogenannten Lagerbewegung, erfolgt.\n"
+"Mit der Lagerbewegung können Sie die Bestandsbewegungen für verschiedene Zwecke wie Transfer, Empfang, Ausgabe, Umpacken usw. registrieren. Um Probleme im Zusammenhang mit Diebstahl und Unterschlagung zu lösen, können Sie immer sicherstellen, dass die Warenbewegung gegen eine Dokumentenreferenz in ASAERP, der sogenannten Lagerbewegung, erfolgt.\n"
 "\n"
 "Schauen wir uns [*dieses Video*](https://www.youtube.com/watch?v=Njt107hlY3I) an, um einen kurzen Überblick über die verschiedenen Szenarien zu erhalten, die in Lagerbewegung\n"
 " behandelt werden."
@@ -557,13 +557,13 @@ msgstr ""
 #. Description of the Onboarding Step 'How to Navigate in ERPNext'
 #: erpnext/setup/onboarding_step/navigation_help/navigation_help.json:5
 msgid ""
-"# Navigation in ERPNext\n"
+"# Navigation in ASAERP\n"
 "\n"
-"Ease of navigating and browsing around the ERPNext is one of our core strengths. In the following video, you will learn how to reach a specific feature in ERPNext via module page or AwesomeBar."
+"Ease of navigating and browsing around the ASAERP is one of our core strengths. In the following video, you will learn how to reach a specific feature in ASAERP via module page or AwesomeBar."
 msgstr ""
-"# Navigation in ERPNext\n"
+"# Navigation in ASAERP\n"
 "\n"
-"Einfaches Navigieren und Browsen in ERPNext ist eine unserer Hauptstärken. Im folgenden Video erfahren Sie, wie Sie eine bestimmte Funktion in ERPNext über die Modulseite oder die AwesomeBar erreichen."
+"Einfaches Navigieren und Browsen in ASAERP ist eine unserer Hauptstärken. Im folgenden Video erfahren Sie, wie Sie eine bestimmte Funktion in ASAERP über die Modulseite oder die AwesomeBar erreichen."
 
 #. Description of the Onboarding Step 'Purchase an Asset'
 #: erpnext/assets/onboarding_step/asset_purchase/asset_purchase.json:5
@@ -585,7 +585,7 @@ msgstr "# Ben. Artikel"
 msgid ""
 "# Review Manufacturing Settings\n"
 "\n"
-"In ERPNext, the Manufacturing module’s features are configurable as per your business needs. Manufacturing Settings is the place where you can set your preferences for:\n"
+"In ASAERP, the Manufacturing module’s features are configurable as per your business needs. Manufacturing Settings is the place where you can set your preferences for:\n"
 "\n"
 "- Capacity planning for allocating jobs to workstations\n"
 "- Raw-material consumption based on BOM or actual\n"
@@ -593,7 +593,7 @@ msgid ""
 msgstr ""
 "# Fertigungseinstellungen\n"
 "\n"
-"Im ERPNext sind die Funktionen des Fertigungsmoduls nach Ihren Geschäftsanforderungen konfigurierbar. Fertigungseinstellungen sind der Ort, an dem Sie Ihre Einstellungen festlegen können für:\n"
+"Im ASAERP sind die Funktionen des Fertigungsmoduls nach Ihren Geschäftsanforderungen konfigurierbar. Fertigungseinstellungen sind der Ort, an dem Sie Ihre Einstellungen festlegen können für:\n"
 "\n"
 "- Kapazitätsplanung für die Zuweisung von Jobs an Arbeitsplätze\n"
 "- Rohstoffverbrauch basierend auf Stücklisten oder effektiven Bedarf\n"
@@ -604,7 +604,7 @@ msgstr ""
 msgid ""
 "# Review Stock Settings\n"
 "\n"
-"In ERPNext, the Stock module’s features are configurable as per your business needs. Stock Settings is the place where you can set your preferences for:\n"
+"In ASAERP, the Stock module’s features are configurable as per your business needs. Stock Settings is the place where you can set your preferences for:\n"
 "- Default values for Item and Pricing\n"
 "- Default valuation method for inventory valuation\n"
 "- Set preference for serialization and batching of item\n"
@@ -612,7 +612,7 @@ msgid ""
 msgstr ""
 "# Lagereinstellungen überprüfen\n"
 "\n"
-"In ERPNext können die Funktionen des Lagermoduls entsprechend Ihren Geschäftsanforderungen konfiguriert werden. In den Lagereinstellungen können Sie Ihre Präferenzen festlegen für:\n"
+"In ASAERP können die Funktionen des Lagermoduls entsprechend Ihren Geschäftsanforderungen konfiguriert werden. In den Lagereinstellungen können Sie Ihre Präferenzen festlegen für:\n"
 "– Standardwerte für Artikel und Preise\n"
 "– Standardbewertungsmethode für die Bestandsbewertung\n"
 "– Präferenzen für die Serialisierung und Stapelverarbeitung\n"
@@ -653,13 +653,13 @@ msgstr ""
 msgid ""
 "# Set Up a Company\n"
 "\n"
-"A company is a legal entity for which you will set up your books of account and create accounting transactions. In ERPNext, you can create multiple companies, and establish relationships (group/subsidiary) among them.\n"
+"A company is a legal entity for which you will set up your books of account and create accounting transactions. In ASAERP, you can create multiple companies, and establish relationships (group/subsidiary) among them.\n"
 "\n"
 "Within the company master, you can capture various default accounts for that Company and set crucial settings related to the accounting methodology followed for a company.\n"
 msgstr ""
 "# Ein Unternehmen einrichten\n"
 "\n"
-"Ein Unternehmen ist eine juristische Person, für die Sie Ihre Geschäftsbücher einrichten und Buchhaltungstransaktionen erstellen werden. In ERPNext können Sie mehrere Unternehmen anlegen und Beziehungen (Konzern/Tochtergesellschaft) zwischen ihnen herstellen.\n"
+"Ein Unternehmen ist eine juristische Person, für die Sie Ihre Geschäftsbücher einrichten und Buchhaltungstransaktionen erstellen werden. In ASAERP können Sie mehrere Unternehmen anlegen und Beziehungen (Konzern/Tochtergesellschaft) zwischen ihnen herstellen.\n"
 "\n"
 "Im Unternehmensstamm können Sie verschiedene Standardkonten für das Unternehmen erfassen und wichtige Einstellungen zur Buchhaltungsmethodik für ein Unternehmen vornehmen.\n"
 
@@ -668,11 +668,11 @@ msgstr ""
 msgid ""
 "# Setting up Taxes\n"
 "\n"
-"ERPNext lets you configure your taxes so that they are automatically applied in your buying and selling transactions. You can configure them globally or even on Items. ERPNext taxes are pre-configured for most regions."
+"ASAERP lets you configure your taxes so that they are automatically applied in your buying and selling transactions. You can configure them globally or even on Items. ASAERP taxes are pre-configured for most regions."
 msgstr ""
 "# Steuern einrichten\n"
 "\n"
-"Mit ERPNext können Sie Ihre Steuern so konfigurieren, dass sie bei Ihren Kauf- und Verkaufstransaktionen automatisch angewendet werden. Sie können sie global oder für einzelne Artikel konfigurieren. ERPNext-Steuern sind für die meisten Regionen vorkonfiguriert."
+"Mit ASAERP können Sie Ihre Steuern so konfigurieren, dass sie bei Ihren Kauf- und Verkaufstransaktionen automatisch angewendet werden. Sie können sie global oder für einzelne Artikel konfigurieren. ASAERP-Steuern sind für die meisten Regionen vorkonfiguriert."
 
 #. Description of the Onboarding Step 'Routing'
 #: erpnext/manufacturing/onboarding_step/routing/routing.json:5
@@ -691,12 +691,12 @@ msgid ""
 "# Setup a Warehouse\n"
 "The warehouse can be your location/godown/store where you maintain the item's inventory, and receive/deliver them to various parties.\n"
 "\n"
-"In ERPNext, you can maintain a Warehouse in the tree structure, so that location and sub-location of an item can be tracked. Also, you can link a Warehouse to a specific Accounting ledger, where the real-time stock value of that warehouse’s item will be reflected."
+"In ASAERP, you can maintain a Warehouse in the tree structure, so that location and sub-location of an item can be tracked. Also, you can link a Warehouse to a specific Accounting ledger, where the real-time stock value of that warehouse’s item will be reflected."
 msgstr ""
 "# Richten Sie ein Lager ein\n"
 "Das Lager kann Ihr Standort/Ihre Niederlassung/Ihr Geschäft sein, in dem Sie den Bestand der Artikel verwalten und diese an verschiedene Parteien empfangen/liefern.\n"
 "\n"
-"In ERPNext können Sie ein Lager in der Baumstruktur verwalten, sodass Standort und Unterstandort eines Artikels verfolgt werden können. Außerdem können Sie ein Lager mit einem bestimmten Buchhaltungskonto verknüpfen, in dem der Echtzeit-Bestandswert des Artikels dieses Lagers angezeigt wird."
+"In ASAERP können Sie ein Lager in der Baumstruktur verwalten, sodass Standort und Unterstandort eines Artikels verfolgt werden können. Außerdem können Sie ein Lager mit einem bestimmten Buchhaltungskonto verknüpfen, in dem der Echtzeit-Bestandswert des Artikels dieses Lagers angezeigt wird."
 
 #. Description of the Onboarding Step 'Track Material Request'
 #: erpnext/buying/onboarding_step/create_a_material_request/create_a_material_request.json:5
@@ -716,12 +716,12 @@ msgstr ""
 #: erpnext/stock/onboarding_step/stock_opening_balance/stock_opening_balance.json:5
 msgid ""
 "# Update Stock Opening Balance\n"
-"It’s an entry to update the stock balance of an item, in a warehouse, on a date and time you are going live on ERPNext.\n"
+"It’s an entry to update the stock balance of an item, in a warehouse, on a date and time you are going live on ASAERP.\n"
 "\n"
 "Once opening stocks are updated, you can create transactions like manufacturing and stock deliveries, where this opening stock will be consumed."
 msgstr ""
 "# Eröffnungsbestand aktualisieren\n"
-"Es handelt sich um einen Eintrag, mit dem Sie den Bestand eines Artikels in einem Lager an einem Datum und zu einer Uhrzeit aktualisieren, zu der Sie ihn in ERPNext in Betrieb nehmen.\n"
+"Es handelt sich um einen Eintrag, mit dem Sie den Bestand eines Artikels in einem Lager an einem Datum und zu einer Uhrzeit aktualisieren, zu der Sie ihn in ASAERP in Betrieb nehmen.\n"
 "\n"
 "Sobald der Anfangsbestand aktualisiert ist, können Sie Transaktionen wie Fertigung und Lagerlieferungen erstellen, bei denen dieser Anfangsbestand verbraucht wird."
 
@@ -730,26 +730,26 @@ msgstr ""
 msgid ""
 "# Updating Opening Balances\n"
 "\n"
-"Once you close the financial statement in previous accounting software, you can update the same as opening in your ERPNext's Balance Sheet accounts. This will allow you to get complete financial statements from ERPNext in the coming years, and discontinue the parallel accounting system right away."
+"Once you close the financial statement in previous accounting software, you can update the same as opening in your ASAERP's Balance Sheet accounts. This will allow you to get complete financial statements from ASAERP in the coming years, and discontinue the parallel accounting system right away."
 msgstr ""
 "# Aktualisieren der Eröffnungssalden\n"
 "\n"
-"Sobald Sie den Jahresabschluss in der vorherigen Buchhaltungssoftware abgeschlossen haben, können Sie die Eröffnungssalden auch in den Bilanzkonten von ERPNext aktualisieren. Auf diese Weise erhalten Sie in den kommenden Jahren vollständige Jahresabschlüsse von ERPNext und können nun das parallele Buchhaltungssystem abschaffen."
+"Sobald Sie den Jahresabschluss in der vorherigen Buchhaltungssoftware abgeschlossen haben, können Sie die Eröffnungssalden auch in den Bilanzkonten von ASAERP aktualisieren. Auf diese Weise erhalten Sie in den kommenden Jahren vollständige Jahresabschlüsse von ASAERP und können nun das parallele Buchhaltungssystem abschaffen."
 
 #. Description of the Onboarding Step 'View Warehouses'
 #: erpnext/stock/onboarding_step/view_warehouses/view_warehouses.json:4
 msgid ""
 "# View Warehouse\n"
-"In ERPNext the term 'warehouse' can be thought of as a storage location.\n"
+"In ASAERP the term 'warehouse' can be thought of as a storage location.\n"
 "\n"
-"Warehouses are arranged in ERPNext in a tree like structure, where multiple sub-warehouses can be grouped under a single warehouse.\n"
+"Warehouses are arranged in ASAERP in a tree like structure, where multiple sub-warehouses can be grouped under a single warehouse.\n"
 "\n"
 "In this step we will view the [**Warehouse Tree**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse#21-tree-view) to view the [**Warehouses**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse) that are set by default."
 msgstr ""
 "# Lager anzeigen\n"
-"In ERPNext kann der Begriff 'Lager' als ein Lagerort verstanden werden.\n"
+"In ASAERP kann der Begriff 'Lager' als ein Lagerort verstanden werden.\n"
 "\n"
-"Lager werden in ERPNext in einer baumartigen Struktur angeordnet, wobei mehrere Unterlager unter einem einzigen Lager zusammengefasst werden können.\n"
+"Lager werden in ASAERP in einer baumartigen Struktur angeordnet, wobei mehrere Unterlager unter einem einzigen Lager zusammengefasst werden können.\n"
 "\n"
 "In diesem Schritt sehen wir uns den [**Lagerbaum**] (https://docs.erpnext.com/docs/user/manual/en/stock/warehouse#21-tree-view) an, um die [**Lager**] (https://docs.erpnext.com/docs/user/manual/en/stock/warehouse) zu sehen, die standardmäßig eingestellt sind."
 
@@ -759,20 +759,20 @@ msgid ""
 "## Products and Services\n"
 "\n"
 "Depending on the nature of your business, you might be selling products or services to your clients or even both. \n"
-"ERPNext is optimized for itemized management of your sales and purchase.\n"
+"ASAERP is optimized for itemized management of your sales and purchase.\n"
 "\n"
 "The **Item Master**  is where you can add all your sales items. If you are in services, you can create an Item for each service that you offer. If you run a manufacturing business, the same master is used for keeping a record of raw materials, sub-assemblies etc.\n"
 "\n"
-"Completing the Item Master is very essential for the successful implementation of ERPNext. We have a brief video introducing the item master for you, you can watch it in the next step."
+"Completing the Item Master is very essential for the successful implementation of ASAERP. We have a brief video introducing the item master for you, you can watch it in the next step."
 msgstr ""
 "## Produkte und Dienstleistungen\n"
 "\n"
 "Je nach Art Ihres Unternehmens verkaufen Sie Ihren Kunden Produkte oder Dienstleistungen oder beides. \n"
-"ERPNext ist für die Verwaltung Ihrer Verkäufe und Einkäufe pro Artikel optimiert.\n"
+"ASAERP ist für die Verwaltung Ihrer Verkäufe und Einkäufe pro Artikel optimiert.\n"
 "\n"
 "Im Artikelstamm können Sie alle Ihre Verkaufsartikel erfassen. Wenn Sie ein Dienstleistungsunternehmen sind, können Sie für jede Dienstleistung, die Sie anbieten, einen Artikel anlegen. Wenn Sie ein produzierendes Unternehmen sind, wird derselbe Artikelstamm für die Erfassung von Rohstoffen, Halbfertigprodukten usw. verwendet.\n"
 "\n"
-"Vollständige Artikelstammdaten sind sehr wichtig für die erfolgreiche Implementierung von ERPNext. Wir haben für Sie ein kurzes Video zur Einführung in den Artikelstamm vorbereitet, das Sie sich im nächsten Schritt ansehen können."
+"Vollständige Artikelstammdaten sind sehr wichtig für die erfolgreiche Implementierung von ASAERP. Wir haben für Sie ein kurzes Video zur Einführung in den Artikelstamm vorbereitet, das Sie sich im nächsten Schritt ansehen können."
 
 #. Description of the Onboarding Step 'Create a Customer'
 #: erpnext/accounts/onboarding_step/create_a_customer/create_a_customer.json:4
@@ -798,13 +798,13 @@ msgstr ""
 msgid ""
 "## Who is a Supplier?\n"
 "\n"
-"Suppliers are companies or individuals who provide you with products or services. ERPNext has comprehensive features for purchase cycles. \n"
+"Suppliers are companies or individuals who provide you with products or services. ASAERP has comprehensive features for purchase cycles. \n"
 "\n"
 "Let's quickly create a supplier with the minimal details required. You need the name of the supplier, assign the supplier to a group, and select the type of the supplier, viz. Company or Individual."
 msgstr ""
 "## Wer ist ein Lieferant?\n"
 "\n"
-"Lieferanten sind Unternehmen oder Einzelpersonen, die Ihnen Produkte oder Dienstleistungen zur Verfügung stellen. ERPNext verfügt über umfassende Funktionen für Einkaufszyklen. \n"
+"Lieferanten sind Unternehmen oder Einzelpersonen, die Ihnen Produkte oder Dienstleistungen zur Verfügung stellen. ASAERP verfügt über umfassende Funktionen für Einkaufszyklen. \n"
 "\n"
 "Lassen Sie uns schnell einen Lieferanten mit den minimal erforderlichen Details anlegen. Sie benötigen den Namen des Lieferanten, müssen den Lieferanten einer Gruppe zuordnen und den Typ des Lieferanten auswählen, d. h. Unternehmen oder Einzelperson."
 
@@ -1609,7 +1609,7 @@ msgstr "<span class=\"h4\"><b>Stammdaten &amp; Berichte</b></span>"
 msgid "<span class=\"h4\"><b>Quick Access</b></span>"
 msgstr "<span class=\"h4\"><b>Schnellzugriff</b></span>"
 
-#. Header text in the ERPNext Settings Workspace
+#. Header text in the ASAERP Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:3
 msgid "<span class=\"h4\"><b>Settings</b></span>"
 msgstr "<span class=\"h4\"><b>Einstellungen</b></span>"
@@ -1623,7 +1623,7 @@ msgstr "<span class=\"h4\"><b>Einstellungen</b></span>"
 msgid "<span class=\"h4\"><b>Shortcuts</b></span>"
 msgstr "<span class=\"h4\"><b>Verknüpfungen</b></span>"
 
-#. Header text in the ERPNext Settings Workspace
+#. Header text in the ASAERP Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:3
 msgid ""
 "<span class=\"h4\"><b>Your Shortcuts\n"
@@ -2688,8 +2688,8 @@ msgstr "Forderungen/Verbindlichkeiten"
 #. Name of a DocType
 #. Title of an Onboarding Step
 #. Label of a Link in the Accounting Workspace
-#. Label of a Link in the ERPNext Settings Workspace
-#. Label of a shortcut in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
+#. Label of a shortcut in the ASAERP Settings Workspace
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json:686
 #: erpnext/accounts/onboarding_step/accounts_settings/accounts_settings.json:19
 #: erpnext/accounts/workspace/accounting/accounting.json:465
@@ -8430,8 +8430,8 @@ msgstr "Kaufrate"
 #. Name of a DocType
 #. Title of an Onboarding Step
 #. Label of a Link in the Buying Workspace
-#. Label of a Link in the ERPNext Settings Workspace
-#. Label of a shortcut in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
+#. Label of a shortcut in the ASAERP Settings Workspace
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:358
 #: erpnext/buying/doctype/buying_settings/buying_settings.json:293
 #: erpnext/buying/onboarding_step/introduction_to_buying/introduction_to_buying.json:19
@@ -8501,7 +8501,7 @@ msgstr "CRM Notiz"
 #. Name of a DocType
 #. Title of an Onboarding Step
 #. Label of a Link in the CRM Workspace
-#. Label of a Link in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
 #: erpnext/crm/doctype/crm_settings/crm_settings.json:145
 #: erpnext/crm/onboarding_step/crm_settings/crm_settings.json:19
 #: erpnext/crm/workspace/crm/crm.json:340
@@ -10940,7 +10940,7 @@ msgstr "Anhänge in Transaktion kopieren"
 msgid "Copy Fields to Variant"
 msgstr "Kopiere Felder auf Varianten"
 
-#. Label of a Card Break in the ERPNext Settings Workspace
+#. Label of a Card Break in the ASAERP Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:314
 msgid "Core"
 msgstr "Kern"
@@ -15635,13 +15635,13 @@ msgstr "ERPNext Integrationen"
 
 #. Name of a Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:13
-msgid "ERPNext Settings"
-msgstr "ERPNext-Einstellungen"
+msgid "ASAERP Settings"
+msgstr "ASAERP-Einstellungen"
 
 #. Label of a Data field in DocType 'Employee Group Table'
 #: erpnext/setup/doctype/employee_group_table/employee_group_table.json:31
-msgid "ERPNext User ID"
-msgstr "ERPNext User ID"
+msgid "ASAERP User ID"
+msgstr "ASAERP User ID"
 
 #. Option for the 'Update frequency of Project' (Select) field in DocType
 #. 'Buying Settings'
@@ -15768,7 +15768,7 @@ msgstr "Elektronische Ausrüstungen"
 msgid "Electronic Invoice Register"
 msgstr "Elektronisches Rechnungsregister"
 
-#. Label of a Card Break in the ERPNext Settings Workspace
+#. Label of a Card Break in the ASAERP Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:73
 msgid "Email / Notifications"
 msgstr "E-Mail / Benachrichtigungen"
@@ -17971,8 +17971,8 @@ msgid "Frappe CRM Allowed User"
 msgstr "Frappe CRM Erlaubter Benutzer"
 
 #: erpnext/crm/frappe_crm_api.py:172
-msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
-msgstr "Die Datensynchronisierung mit Frappe CRM ist in ERPNext nicht aktiviert. Wenden Sie sich an den System-Manager von ERPNext."
+msgid "Frappe CRM data synchronization is not enabled on ASAERP. Contact System Manager of ASAERP."
+msgstr "Die Datensynchronisierung mit Frappe CRM ist in ASAERP nicht aktiviert. Wenden Sie sich an den System-Manager von ASAERP."
 
 #: erpnext/setup/install.py:235
 msgid "Frappe School"
@@ -18861,8 +18861,8 @@ msgid "Give free item for every N quantity"
 msgstr "Einen Artikel für jede Menge N verschenken"
 
 #. Name of a DocType
-#. Label of a Link in the ERPNext Settings Workspace
-#. Label of a shortcut in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
+#. Label of a shortcut in the ASAERP Settings Workspace
 #: erpnext/setup/doctype/global_defaults/global_defaults.json:93
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:344
 msgid "Global Defaults"
@@ -19606,8 +19606,8 @@ msgstr "Wie häufig sollen Projekte hinsichtlich der Gesamteinkaufskosten aktual
 
 #. Title of an Onboarding Step
 #: erpnext/setup/onboarding_step/navigation_help/navigation_help.json:18
-msgid "How to Navigate in ERPNext"
-msgstr "So navigieren Sie in ERPNext"
+msgid "How to Navigate in ASAERP"
+msgstr "So navigieren Sie in ASAERP"
 
 #. Label of a Float field in DocType 'Timesheet Detail'
 #: erpnext/projects/doctype/timesheet_detail/timesheet_detail.json:67
@@ -20004,12 +20004,12 @@ msgid "If this item has variants, then it cannot be selected in sales orders etc
 msgstr "Wenn dieser Artikel Varianten hat, dann kann er bei den Aufträgen, etc. nicht ausgewählt werden"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:27
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
-msgstr "Wenn diese Option auf 'Ja' gesetzt ist, validiert ERPNext, dass Sie eine Bestellung angelegt haben, bevor Sie eine Eingangsrechnung oder einen Eingangsbeleg erfassen können. Diese Konfiguration kann für einzelne Lieferanten überschrieben werden, indem Sie die Option 'Erstellung von Eingangsrechnungen ohne Bestellung zulassen' im Lieferantenstamm aktivieren."
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+msgstr "Wenn diese Option auf 'Ja' gesetzt ist, validiert ASAERP, dass Sie eine Bestellung angelegt haben, bevor Sie eine Eingangsrechnung oder einen Eingangsbeleg erfassen können. Diese Konfiguration kann für einzelne Lieferanten überschrieben werden, indem Sie die Option 'Erstellung von Eingangsrechnungen ohne Bestellung zulassen' im Lieferantenstamm aktivieren."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:34
-msgid "If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
-msgstr "Wenn diese Option auf 'Ja' gesetzt ist, validiert ERPNext, dass Sie einen Eingangsbeleg angelegt haben, bevor Sie eine Eingangsrechnung erfassen können. Diese Konfiguration kann für einzelne Lieferanten überschrieben werden, indem Sie die Option 'Erstellung von Kaufrechnungen ohne Eingangsbeleg zulassen' im Lieferantenstamm aktivieren."
+msgid "If this option is configured 'Yes', ASAERP will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+msgstr "Wenn diese Option auf 'Ja' gesetzt ist, validiert ASAERP, dass Sie einen Eingangsbeleg angelegt haben, bevor Sie eine Eingangsrechnung erfassen können. Diese Konfiguration kann für einzelne Lieferanten überschrieben werden, indem Sie die Option 'Erstellung von Kaufrechnungen ohne Eingangsbeleg zulassen' im Lieferantenstamm aktivieren."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid "If ticked, multiple materials can be used for a single Work Order. This is useful if one or more time consuming products are being manufactured."
@@ -20030,8 +20030,8 @@ msgid "If yes, then this warehouse will be used to store rejected materials"
 msgstr "Falls aktiviert, wird dieses Lager verwendet, um abgelehnte Ware zu lagern"
 
 #: erpnext/stock/doctype/item/item.js:951
-msgid "If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item."
-msgstr "Wenn Sie diesen Artikel in Ihrem Inventar führen, nimmt ERPNext für jede Transaktion dieses Artikels einen Lagerbuch-Eintrag vor."
+msgid "If you are maintaining stock of this Item in your Inventory, ASAERP will make a stock ledger entry for each transaction of this item."
+msgstr "Wenn Sie diesen Artikel in Ihrem Inventar führen, nimmt ASAERP für jede Transaktion dieses Artikels einen Lagerbuch-Eintrag vor."
 
 #. Description of the 'Unreconciled Entries' (Section Break) field in DocType
 #. 'Payment Reconciliation'
@@ -24536,8 +24536,8 @@ msgstr "Lassen Sie uns die Lagerhaltung einrichten."
 
 #. Title of the Module Onboarding 'Home'
 #: erpnext/setup/module_onboarding/home/home.json:46
-msgid "Let's begin your journey with ERPNext"
-msgstr "Beginnen wir Ihre Reise mit ERPNext"
+msgid "Let's begin your journey with ASAERP"
+msgstr "Beginnen wir Ihre Reise mit ASAERP"
 
 #. Label of an action in the Onboarding Step 'Purchase an Asset'
 #: erpnext/assets/onboarding_step/asset_purchase/asset_purchase.json:3
@@ -25620,7 +25620,7 @@ msgstr "Fertigungsabteilung"
 #. Name of a DocType
 #. Title of an Onboarding Step
 #. Label of a Link in the Manufacturing Workspace
-#. Label of a Link in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.json:263
 #: erpnext/manufacturing/onboarding_step/explore_manufacturing_settings/explore_manufacturing_settings.json:19
 #: erpnext/manufacturing/onboarding_step/introduction_to_manufacturing/introduction_to_manufacturing.json:17
@@ -26572,7 +26572,7 @@ msgstr "Zahlungsmodi"
 msgid "Modified On"
 msgstr "Geändert am"
 
-#. Label of a Card Break in the ERPNext Settings Workspace
+#. Label of a Card Break in the ASAERP Settings Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:354
 msgid "Module Settings"
 msgstr "Moduleinstellungen"
@@ -34296,7 +34296,7 @@ msgstr "Projektleiter"
 
 #. Name of a DocType
 #. Label of a Link in the Projects Workspace
-#. Label of a Link in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
 #: erpnext/projects/doctype/projects_settings/projects_settings.json:43
 #: erpnext/projects/workspace/projects/projects.json:187
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:422
@@ -41328,8 +41328,8 @@ msgstr "Verkaufspreis"
 #. Name of a DocType
 #. Title of an Onboarding Step
 #. Label of a Link in the Selling Workspace
-#. Label of a Link in the ERPNext Settings Workspace
-#. Label of a shortcut in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
+#. Label of a shortcut in the ASAERP Settings Workspace
 #: erpnext/selling/doctype/selling_settings/selling_settings.json:246
 #: erpnext/selling/onboarding_step/selling_settings/selling_settings.json:19
 #: erpnext/selling/workspace/selling/selling.json:224
@@ -43994,8 +43994,8 @@ msgid "Stock Reserved Qty (in Stock UOM)"
 msgstr "Reservierter Bestand (in Lager-ME)"
 
 #. Label of a Section Break field in DocType 'Company'
-#. Label of a Link in the ERPNext Settings Workspace
-#. Label of a shortcut in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
+#. Label of a shortcut in the ASAERP Settings Workspace
 #. Name of a DocType
 #. Label of a Link in the Stock Workspace
 #: erpnext/selling/doctype/selling_settings/selling_settings.py:90
@@ -45278,7 +45278,7 @@ msgstr "Supportportal"
 msgid "Support Search Source"
 msgstr "Support-Suchquelle"
 
-#. Label of a Link in the ERPNext Settings Workspace
+#. Label of a Link in the ASAERP Settings Workspace
 #. Name of a DocType
 #. Label of a Link in the Support Workspace
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json:432
@@ -47044,8 +47044,8 @@ msgid "This action will stop future billing. Are you sure you want to cancel thi
 msgstr "Diese Aktion wird die zukünftige Abrechnung stoppen. Sind Sie sicher, dass Sie dieses Abonnement kündigen möchten?"
 
 #: erpnext/accounts/doctype/bank_account/bank_account.js:35
-msgid "This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?"
-msgstr "Durch diese Aktion wird die Verknüpfung dieses Kontos mit einem externen Dienst, der ERPNext mit Ihren Bankkonten integriert, aufgehoben. Es kann nicht ungeschehen gemacht werden. Bist du sicher ?"
+msgid "This action will unlink this account from any external service integrating ASAERP with your bank accounts. It cannot be undone. Are you certain ?"
+msgstr "Durch diese Aktion wird die Verknüpfung dieses Kontos mit einem externen Dienst, der ASAERP mit Ihren Bankkonten integriert, aufgehoben. Es kann nicht ungeschehen gemacht werden. Bist du sicher ?"
 
 #: erpnext/assets/doctype/asset/asset.py:371
 msgid "This asset category is marked as non-depreciable. Please disable depreciation calculation or choose a different category."
@@ -47131,8 +47131,8 @@ msgid "This is a root territory and cannot be edited."
 msgstr "Dies ist ein Root-Gebiet und kann nicht bearbeitet werden."
 
 #: erpnext/portal/doctype/homepage/homepage.py:31
-msgid "This is an example website auto-generated from ERPNext"
-msgstr "Dies ist eine Beispiel-Webseite, von ERPNext automatisch generiert"
+msgid "This is an example website auto-generated from ASAERP"
+msgstr "Dies ist eine Beispiel-Webseite, von ASAERP automatisch generiert"
 
 #: erpnext/stock/doctype/item/item_dashboard.py:7
 msgid "This is based on stock movement. See {0} for details"
@@ -49875,8 +49875,8 @@ msgid "User has not applied rule on the invoice {0}"
 msgstr "Der Benutzer hat die Regel für die Rechnung {0} nicht angewendet."
 
 #: erpnext/crm/frappe_crm_api.py:183
-msgid "User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext."
-msgstr "Benutzer ist nicht berechtigt, Daten von Frappe CRM mit ERPNext zu synchronisieren. Wenden Sie sich an den System-Manager von ERPNext."
+msgid "User not allowed to synchronize data from Frappe CRM on ASAERP. Contact System Manager of ASAERP."
+msgstr "Benutzer ist nicht berechtigt, Daten von Frappe CRM mit ASAERP zu synchronisieren. Wenden Sie sich an den System-Manager von ASAERP."
 
 #: erpnext/setup/doctype/employee/employee.py:186
 msgid "User {0} does not exist"
@@ -50718,8 +50718,8 @@ msgid "Vouchers"
 msgstr "Gutscheine"
 
 #: erpnext/patches/v15_0/remove_exotel_integration.py:32
-msgid "WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration."
-msgstr "WARNUNG: Die Exotel-App wurde von ERPNext getrennt. Bitte installieren Sie die App, um die Exotel-Integration weiterhin zu verwenden."
+msgid "WARNING: Exotel app has been separated from ASAERP, please install the app to continue using Exotel integration."
+msgstr "WARNUNG: Die Exotel-App wurde von ASAERP getrennt. Bitte installieren Sie die App, um die Exotel-Integration weiterhin zu verwenden."
 
 #. Label of a Link field in DocType 'Purchase Invoice Item'
 #. Label of a Link field in DocType 'Purchase Order Item'
@@ -51891,8 +51891,8 @@ msgstr "Sie müssen den POS-Abschlusseintrag {} stornieren, um diesen Beleg stor
 
 #. Success message of the Module Onboarding 'Home'
 #: erpnext/setup/module_onboarding/home/home.json:45
-msgid "You're ready to start your journey with ERPNext"
-msgstr "Sie sind bereit, Ihre Reise mit ERPNext zu beginnen"
+msgid "You're ready to start your journey with ASAERP"
+msgstr "Sie sind bereit, Ihre Reise mit ASAERP zu beginnen"
 
 #. Name of a report
 #: erpnext/utilities/report/youtube_interactions/youtube_interactions.json:17
@@ -51958,8 +51958,8 @@ msgid "Zip File"
 msgstr "Zip-Datei"
 
 #: erpnext/stock/reorder_item.py:368
-msgid "[Important] [ERPNext] Auto Reorder Errors"
-msgstr "[Wichtig] [ERPNext] Fehler bei der automatischen Neuordnung"
+msgid "[Important] [ASAERP] Auto Reorder Errors"
+msgstr "[Wichtig] [ASAERP] Fehler bei der automatischen Neuordnung"
 
 #: erpnext/controllers/status_updater.py:257
 msgid "`Allow Negative rates for Items`"
