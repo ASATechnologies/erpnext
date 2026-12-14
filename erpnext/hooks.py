@@ -13,7 +13,7 @@ app_home = "/desk/home"
 add_to_apps_screen = [
 	{
 		"name": "erpnext",
-		"logo": "/assets/erpnext/images/asaerp-logo-rounded.png",
+		"logo": "/assets/erpnext/images/asaerp-app-icon.png",
 		"title": "ASAERP",
 		"route": app_home,
 		"setup_wizard_text": "Let's give your business a home.",
